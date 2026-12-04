@@ -53,6 +53,7 @@ export const parcoursResume = {
 export const formations = [
   {
     title: "Formation professionnelle en développement web",
+    imageUrl: "/images/cards/form-hopes.jpg",
     school: "Hopes Formation",
     location: "Antananarivo, Madagascar",
     period: "2024 - 2025",
@@ -63,6 +64,7 @@ export const formations = [
   },
   {
     title: "Développement de mini-jeux créatifs",
+    imageUrl: "/images/cards/form-odc.jpg",
     school: "Orange Digital Center",
     location: "Antananarivo, Madagascar",
     period: "Novembre 2025",
@@ -73,6 +75,7 @@ export const formations = [
   },
   {
     title: "Développement Web",
+    imageUrl: "/images/cards/form-nirinfo.jpg",
     school: "Nir'info",
     location: "Antananarivo, Madagascar",
     period: "2024",
@@ -83,6 +86,7 @@ export const formations = [
   },
   {
     title: "English Language – Intermediate",
+    imageUrl: "/images/cards/form-itti.jpg",
     school: "ITTI Madagascar",
     location: "Madagascar",
     period: "2025",
@@ -92,6 +96,7 @@ export const formations = [
   },
   {
     title: "Français – DELF B1, B2",
+    imageUrl: "/images/cards/form-delf.jpg",
     school: "Alliance Française de Madagascar",
     location: "Madagascar",
     period: "2021",
@@ -101,6 +106,7 @@ export const formations = [
   },
   {
     title: "Master I en Géologie appliquée et Environnement",
+    imageUrl: "/images/cards/form-geologie.jpg",
     school: "Institut Supérieur de Soavinandriana",
     location: "Itasy, Madagascar",
     period: "2021 - 2023",
@@ -110,6 +116,7 @@ export const formations = [
   },
   {
     title: "Licence en Sciences agronomiques",
+    imageUrl: "/images/cards/form-agronomie.jpg",
     school: "University FJKM Ravelojaona",
     location: "Ampandrana, Antananarivo",
     period: "2020",
@@ -122,6 +129,7 @@ export const formations = [
 export const experiences = [
   {
     title: "Développeur web (CDI)",
+    imageUrl: "/images/cards/exp-isa-cdi.jpg",
     company: "ISA Solutions",
     period: "Septembre 2026 - Aujourd'hui",
     description: "Développement web fullstack au sein d'ISA Solutions.",
@@ -130,6 +138,7 @@ export const experiences = [
   },
   {
     title: "Développeur web (stage)",
+    imageUrl: "/images/cards/exp-isa-stage.jpg",
     company: "ISA Solutions",
     period: "Décembre 2025 - Août 2026",
     description: "Projets réalisés : Winorwin, BSM RH, BSM Online et I-Asa.",
@@ -138,6 +147,7 @@ export const experiences = [
   },
   {
     title: "Développeur web (stage)",
+    imageUrl: "/images/cards/exp-inumera.jpg",
     company: "I-numera",
     period: "2025",
     description:
@@ -201,6 +211,7 @@ const P = {
   /* Projets professionnels : `company` = entreprise, `url` = site public éventuel */
   bsmOnline: {
     title: "BSM Online",
+    imageUrl: "/images/cards/bsm-online.jpg",
     company: "ISA Solutions",
     technologies: ["React", "TypeScript", "Node.js", "TanStack Query", "GraphQL"],
     description:
@@ -209,6 +220,7 @@ const P = {
   },
   bsmRh: {
     title: "BSM RH",
+    imageUrl: "/images/cards/bsm-rh.jpg",
     company: "ISA Solutions",
     technologies: ["React", "TypeScript", "Node.js", "TanStack Query", "GraphQL"],
     description:
@@ -217,6 +229,7 @@ const P = {
   },
   iAsa: {
     title: "I-Asa",
+    imageUrl: "/images/cards/i-asa.jpg",
     company: "ISA Solutions",
     technologies: ["React", "TypeScript", "Node.js", "TanStack Query", "GraphQL"],
     description:
@@ -225,14 +238,17 @@ const P = {
   },
   winorwin: {
     title: "Winorwin",
+    imageUrl: "/images/cards/winorwin.jpg",
     company: "ISA Solutions",
     url: "https://www.winorwin.fr/",
     technologies: ["Python", "Django"],
-    description: "Site Winorwin, développé chez ISA Solutions avec Python et Django.",
+    description:
+      "Site de WinOrWin, réseau de clubs d'affaires en France, développé chez ISA Solutions avec Python et Django.",
     color: "#0c4b33",
   },
   outscaller: {
     title: "Outscaller",
+    imageUrl: "/images/cards/outscaller.jpg",
     company: "I-numera",
     technologies: ["SaaS"],
     description:
