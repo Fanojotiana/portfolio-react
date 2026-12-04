@@ -127,8 +127,8 @@ section { padding-left: 80px; padding-right: 80px; }
 .hero-home {
   background-color: rgb(var(--bg));
   background-image:
-    linear-gradient(90deg, rgb(var(--bg)) 0%, rgb(var(--bg)) 38%, rgb(var(--bg) / 0.8) 52%, rgb(var(--bg) / 0.0) 75%),
-    url(/images/fanojo_hero.png);
+    linear-gradient(90deg, rgb(var(--bg)) 0%, rgb(var(--bg)) 45%, rgb(var(--bg) / 0.8) 56%, rgb(var(--bg) / 0) 80%),
+    url(/images/profil.jpg);
   background-position: 0 0, right center;
   background-size: 100% 100%, auto 100%;
   background-repeat: no-repeat;
@@ -137,7 +137,7 @@ section { padding-left: 80px; padding-right: 80px; }
 .hero-parcours { background-image: linear-gradient(135deg, #1c3a2a 0%, rgb(var(--bg)) 55%, #2b2b1b 100%); background-position: top; }
 @media (max-width: 768px) {
   .hero-home, .hero-technos, .hero-parcours { background-color: rgb(var(--bg)); background-image: none; }
-  .hero-home > div     { background-image: url(/images/fanojo_hero.png); background-position: 50% 20%; }
+  .hero-home > div     { background-image: url(/images/profil.jpg); background-position: 50% 20%; }
   .hero-home > div p   { display: none; }
   .hero-technos > div  { background-image: linear-gradient(160deg, #2a3a5a, rgb(var(--bg))); background-position: 50%; }
   .hero-parcours > div { background-image: linear-gradient(160deg, #2a5a3a, rgb(var(--bg))); background-position: 50%; }
@@ -472,8 +472,8 @@ section { padding-left: 80px; padding-right: 80px; }
 .avatar {
   cursor: pointer;
   background-color: #6e6d6d;
-  background-image: url(/images/fanojo_hero.png);
-  background-position: 50%;
+  background-image: url(/images/profil.jpg);
+  background-position: 50% 30%;
   background-repeat: no-repeat;
   background-size: cover;
   border-radius: 4px;
@@ -653,9 +653,8 @@ section { padding-left: 80px; padding-right: 80px; }
 .profil-wrapper .image {
   flex-shrink: 0;
   background-color: rgb(var(--profil));
-  background-image: url(/images/fanojo_hero.png);
-  background-position: 50% 25%;
-  background-position: 50%;
+  background-image: url(/images/profil.jpg);
+  background-position: 50% 30%;
   background-repeat: no-repeat;
   background-size: cover;
   border-radius: 8px 8px 0 0;
