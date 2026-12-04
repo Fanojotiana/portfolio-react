@@ -169,3 +169,18 @@ export const NavServicesIcon = (p) => (
     </g>
   </Svg>
 );
+
+export const SunIcon = (p) => (
+  <Svg size={22} {...p}>
+    <g fill="none" stroke="currentColor" strokeLinecap="round" strokeWidth="1.8">
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+    </g>
+  </Svg>
+);
+
+export const MoonIcon = (p) => (
+  <Svg size={22} {...p}>
+    <path fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11" />
+  </Svg>
+);
