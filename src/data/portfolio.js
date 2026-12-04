@@ -198,33 +198,37 @@ const P = {
     color: "#a855f7",
   },
 
-  /* Projets professionnels (sans lien public : `company` remplace le lien GitHub) */
+  /* Projets professionnels : `company` = entreprise, `url` = site public éventuel */
   bsmOnline: {
     title: "BSM Online",
     company: "ISA Solutions",
     technologies: ["React", "TypeScript", "Node.js", "TanStack Query", "GraphQL"],
-    description: "Projet réalisé chez ISA Solutions avec React, TypeScript, Node.js, TanStack Query et GraphQL.",
+    description:
+      "Application de gestion des élèves de la British School of Madagascar, développée chez ISA Solutions avec React, TypeScript, Node.js, TanStack Query et GraphQL.",
     color: "#b91c1c",
   },
   bsmRh: {
     title: "BSM RH",
     company: "ISA Solutions",
     technologies: ["React", "TypeScript", "Node.js", "TanStack Query", "GraphQL"],
-    description: "Projet réalisé chez ISA Solutions avec React, TypeScript, Node.js, TanStack Query et GraphQL.",
+    description:
+      "Application de gestion des ressources humaines de la British School of Madagascar, développée chez ISA Solutions avec React, TypeScript, Node.js, TanStack Query et GraphQL.",
     color: "#1e3a8a",
   },
   iAsa: {
     title: "I-Asa",
     company: "ISA Solutions",
     technologies: ["React", "TypeScript", "Node.js", "TanStack Query", "GraphQL"],
-    description: "Projet réalisé chez ISA Solutions avec React, TypeScript, Node.js, TanStack Query et GraphQL.",
+    description:
+      "Application de gestion des ressources humaines, développée chez ISA Solutions avec React, TypeScript, Node.js, TanStack Query et GraphQL.",
     color: "#7c3aed",
   },
   winorwin: {
     title: "Winorwin",
     company: "ISA Solutions",
+    url: "https://www.winorwin.fr/",
     technologies: ["Python", "Django"],
-    description: "Projet réalisé chez ISA Solutions avec Python et Django.",
+    description: "Site Winorwin, développé chez ISA Solutions avec Python et Django.",
     color: "#0c4b33",
   },
   outscaller: {

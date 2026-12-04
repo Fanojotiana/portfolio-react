@@ -20,6 +20,7 @@ const projectToCard = (p) => ({
   description: p.description,
   meta: [
     p.company && { label: "Entreprise", value: p.company },
+    p.url && { label: "URL du site", value: stripProto(p.url).replace(/\/$/, ""), href: p.url },
     p.github && { label: "Code source", value: stripProto(p.github), href: p.github },
   ].filter(Boolean),
 });
