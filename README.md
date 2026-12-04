@@ -1,12 +1,42 @@
-# React + Vite
+# Portfolio — Fanojotiana Randriamitantsoa
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfolio personnel (React + Vite) au style « plateforme de streaming » : rangées de cartes défilantes, fiches détaillées en fenêtre, navigation mobile en bas d'écran.
 
-Currently, two official plugins are available:
+## Lancer le projet
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```bash
+npm install
+npm run dev      # développement
+npm run build    # version de production dans dist/
+npm run preview  # tester la version de production
+```
 
-## Expanding the ESLint configuration
+## Modifier le contenu
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Tout le texte du site (profil, projets, technos, formations, expériences, services, contact) se trouve dans **`src/data/portfolio.js`**. Il n'y a rien à toucher dans les composants pour ajouter un projet ou changer un texte.
+
+- Image d'une carte : `imageUrl` (URL externe ou fichier placé dans `public/images/`). Sans image, un dégradé de la couleur `color` s'affiche.
+- Photo de profil (haut de page, avatar, fenêtre profil) : `public/images/fanojo_hero.png`.
+- Formulaire de contact : identifiants EmailJS dans `contact.emailjs`.
+
+## Pages
+
+| Adresse | Contenu |
+|---|---|
+| `#/` | Projets |
+| `#/technos` | Technologies maîtrisées |
+| `#/parcours` | Expériences et formations |
+| `#/services` | Services proposés |
+
+Le routage utilise le hash (`#/...`) pour fonctionner sur n'importe quel hébergement statique (GitHub Pages, Netlify, Vercel…) sans configuration.
+
+## Structure
+
+```
+src/
+  data/portfolio.js     contenu du site
+  pages/Pages.jsx       les 4 pages
+  components/           header, footer, cartes, rangées, fenêtres, icônes
+  hooks/                useIsMobile, useHashRoute, useImage
+  styles/style.css      styles
+```
