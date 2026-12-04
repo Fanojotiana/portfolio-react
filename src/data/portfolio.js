@@ -104,26 +104,6 @@ export const formations = [
     tags: ["Français", "DELF"],
     color: "#2563eb",
   },
-  {
-    title: "Master I en Géologie appliquée et Environnement",
-    imageUrl: "/images/cards/form-geologie.jpg",
-    school: "Institut Supérieur de Soavinandriana",
-    location: "Itasy, Madagascar",
-    period: "2021 - 2023",
-    description: "Master I en géologie appliquée et environnement.",
-    tags: ["Géologie", "Environnement"],
-    color: "#92400e",
-  },
-  {
-    title: "Licence en Sciences agronomiques",
-    imageUrl: "/images/cards/form-agronomie.jpg",
-    school: "University FJKM Ravelojaona",
-    location: "Ampandrana, Antananarivo",
-    period: "2020",
-    description: "Licence en sciences agronomiques.",
-    tags: ["Agronomie"],
-    color: "#15803d",
-  },
 ];
 
 export const experiences = [
