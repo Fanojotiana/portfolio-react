@@ -16,6 +16,7 @@ npm run preview  # tester la version de production
 Tout le texte du site (profil, projets, technos, formations, expériences, services, contact) se trouve dans **`src/data/portfolio.js`**. Il n'y a rien à toucher dans les composants pour ajouter un projet ou changer un texte.
 
 - Image d'une carte : `imageUrl` (URL externe ou fichier placé dans `public/images/`). Sans image, un dégradé de la couleur `color` s'affiche.
+- Images des cartes Parcours et Projets professionnels : `public/images/cards/`. Photos issues d'[Unsplash](https://unsplash.com) (licence libre), sauf `winorwin.jpg` (image de partage du site winorwin.fr).
 - Photo de profil (haut de page, avatar, fenêtre profil) : `public/images/profil.jpg`.
 - Formulaire de contact : identifiants EmailJS dans `contact.emailjs`.
 

@@ -27,6 +27,7 @@ const projectToCard = (p) => ({
 
 const formationToCard = (f) => ({
   title: f.title,
+  imageUrl: f.imageUrl,
   subtitle: f.school,
   color: f.color,
   note: f.period,
@@ -41,6 +42,7 @@ const formationToCard = (f) => ({
 
 const experienceToCard = (e) => ({
   title: `${e.title} – ${e.company}`,
+  imageUrl: e.imageUrl,
   subtitle: e.company,
   color: e.color,
   note: e.period,
