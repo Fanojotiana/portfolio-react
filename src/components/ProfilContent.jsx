@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { experiences, formations, parcoursResume, profile } from "../data/portfolio";
-import { DiplomaIcon, JobIcon, LangIcon } from "./Icons";
+import { DiplomaIcon, HeartIcon, JobIcon, LangIcon } from "./Icons";
 
 const Item = ({ icon, title, date, place }) => (
   <div className="card-item static">
@@ -32,6 +32,7 @@ export default function ProfilContent() {
               items={[
                 { icon: <div className="avatar" />, title: profile.fullName.toUpperCase(), place: parcoursResume.headline },
                 { icon: <LangIcon />, title: "Langues", place: parcoursResume.languages },
+                { icon: <HeartIcon />, title: "Centres d'intérêt", place: parcoursResume.interests },
               ]}
             />
           </div>
