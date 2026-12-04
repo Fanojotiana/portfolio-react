@@ -184,3 +184,9 @@ export const MoonIcon = (p) => (
     <path fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11" />
   </Svg>
 );
+
+export const HeartIcon = (p) => (
+  <Svg size={28} {...p}>
+    <path fill="none" stroke="currentColor" strokeLinejoin="round" strokeWidth="1.5" d="M12 20s-7.5-4.6-9.2-9.4C1.6 7.2 3.8 4 7.1 4c2 0 3.6 1.1 4.9 2.9C13.3 5.1 14.9 4 16.9 4c3.3 0 5.5 3.2 4.3 6.6C19.5 15.4 12 20 12 20" />
+  </Svg>
+);

@@ -10,15 +10,19 @@ const stripProto = (u = "") => u.replace(/^https?:\/\//, "");
 /* Conversion des données vers le format des cartes */
 const projectToCard = (p) => ({
   title: p.title,
-  subtitle: stripProto(p.github),
-  url: p.github,
-  urlLabel: "Voir sur GitHub",
+  subtitle: p.github ? stripProto(p.github) : p.company,
+  url: p.github || p.url,
+  urlLabel: p.github ? "Voir sur GitHub" : "Visiter le site",
   imageUrl: p.imageUrl,
   color: p.color,
-  note: p.note,
+  note: p.note || p.company,
   tags: p.technologies,
   description: p.description,
-  meta: [{ label: "Code source", value: stripProto(p.github), href: p.github }],
+  meta: [
+    p.company && { label: "Entreprise", value: p.company },
+    p.url && { label: "URL du site", value: stripProto(p.url).replace(/\/$/, ""), href: p.url },
+    p.github && { label: "Code source", value: stripProto(p.github), href: p.github },
+  ].filter(Boolean),
 });
 
 const formationToCard = (f) => ({
@@ -36,7 +40,7 @@ const formationToCard = (f) => ({
 });
 
 const experienceToCard = (e) => ({
-  title: e.title,
+  title: `${e.title} – ${e.company}`,
   subtitle: e.company,
   color: e.color,
   note: e.period,

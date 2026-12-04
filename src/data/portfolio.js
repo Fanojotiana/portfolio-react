@@ -46,10 +46,21 @@ export const contact = {
 export const parcoursResume = {
   title: "Mon profil & mon parcours",
   headline: "Développeur Web Fullstack",
-  languages: "Français, Anglais (certifié C1)",
+  languages: "Malagasy, Français (DELF B2), Anglais (intermédiaire)",
+  interests: "Sport, Musique, Échecs, Voyage",
 };
 
 export const formations = [
+  {
+    title: "Formation professionnelle en développement web",
+    school: "Hopes Formation",
+    location: "Antananarivo, Madagascar",
+    period: "2024 - 2025",
+    description:
+      "Formation complète en développement web moderne, technologies front-end et back-end. Maîtrise des technologies web actuelles et réalisation de projets web professionnels.",
+    tags: ["Front-end", "Back-end"],
+    color: "#0891b2",
+  },
   {
     title: "Développement de mini-jeux créatifs",
     school: "Orange Digital Center",
@@ -62,16 +73,6 @@ export const formations = [
   },
   {
     title: "Développement Web",
-    school: "Hopes Formations",
-    location: "Antananarivo, Madagascar",
-    period: "2024 - 2025",
-    description:
-      "Formation complète en développement web moderne, technologies front-end et back-end. Maîtrise des technologies web actuelles et réalisation de projets web professionnels.",
-    tags: ["Front-end", "Back-end"],
-    color: "#0891b2",
-  },
-  {
-    title: "Développement Web",
     school: "Nir'info",
     location: "Antananarivo, Madagascar",
     period: "2024",
@@ -80,16 +81,68 @@ export const formations = [
     tags: ["React", "Full-stack"],
     color: "#6d28d9",
   },
+  {
+    title: "English Language – Intermediate",
+    school: "ITTI Madagascar",
+    location: "Madagascar",
+    period: "2025",
+    description: "Formation en langue anglaise, niveau intermédiaire.",
+    tags: ["Anglais"],
+    color: "#1d4ed8",
+  },
+  {
+    title: "Français – DELF B1, B2",
+    school: "Alliance Française de Madagascar",
+    location: "Madagascar",
+    period: "2021",
+    description: "Diplômes d'études en langue française DELF, niveaux B1 et B2.",
+    tags: ["Français", "DELF"],
+    color: "#2563eb",
+  },
+  {
+    title: "Master I en Géologie appliquée et Environnement",
+    school: "Institut Supérieur de Soavinandriana",
+    location: "Itasy, Madagascar",
+    period: "2021 - 2023",
+    description: "Master I en géologie appliquée et environnement.",
+    tags: ["Géologie", "Environnement"],
+    color: "#92400e",
+  },
+  {
+    title: "Licence en Sciences agronomiques",
+    school: "University FJKM Ravelojaona",
+    location: "Ampandrana, Antananarivo",
+    period: "2020",
+    description: "Licence en sciences agronomiques.",
+    tags: ["Agronomie"],
+    color: "#15803d",
+  },
 ];
 
 export const experiences = [
   {
-    title: "Développeur Junior (stage)",
-    company: "I-Numera Corporation",
+    title: "Développeur web (CDI)",
+    company: "ISA Solutions",
+    period: "Septembre 2026 - Aujourd'hui",
+    description: "Développement web fullstack au sein d'ISA Solutions.",
+    tags: ["React", "TypeScript", "Node.js", "GraphQL"],
+    color: "#7c3aed",
+  },
+  {
+    title: "Développeur web (stage)",
+    company: "ISA Solutions",
+    period: "Décembre 2025 - Août 2026",
+    description: "Projets réalisés : Winorwin, BSM RH, BSM Online et I-Asa.",
+    tags: ["React", "TypeScript", "Node.js", "GraphQL", "Python", "Django"],
+    color: "#6d28d9",
+  },
+  {
+    title: "Développeur web (stage)",
+    company: "I-numera",
     period: "2025",
     description:
-      "Apprentissage des bonnes pratiques de développement et participation à différents projets web.",
-    tags: ["Projets web", "Bonnes pratiques"],
+      "Projet Outscaller : développement d'une plateforme SaaS pour centres d'appel et freelances. Espace de travail clé en main pour les agents, centralisation des projets prêts à prospecter avec leur cahier des charges, suivi de la production des appels et des résultats, gestion automatique des abonnements et des commissions.",
+    tags: ["SaaS", "Outscaller"],
     color: "#059669",
   },
 ];
@@ -126,7 +179,7 @@ const P = {
     color: "#06b6d4",
   },
   school: {
-    title: "Gestion d'école",
+    title: "TiaSchool",
     imageUrl: "https://i.pinimg.com/736x/bc/2f/c9/bc2fc951e93524dafcd7e1cb1fff14ff.jpg",
     technologies: ["Laravel", "PHP", "MySQL", "Bootstrap 5", "JavaScript"],
     github: "https://github.com/Fanojotiana/Gestion-d-ecole",
@@ -144,11 +197,54 @@ const P = {
       "Réseau social professionnel : création de profil, candidatures aux offres, publication de contenu, messagerie en temps réel et notifications.",
     color: "#a855f7",
   },
+
+  /* Projets professionnels : `company` = entreprise, `url` = site public éventuel */
+  bsmOnline: {
+    title: "BSM Online",
+    company: "ISA Solutions",
+    technologies: ["React", "TypeScript", "Node.js", "TanStack Query", "GraphQL"],
+    description:
+      "Application de gestion des élèves de la British School of Madagascar, développée chez ISA Solutions avec React, TypeScript, Node.js, TanStack Query et GraphQL.",
+    color: "#b91c1c",
+  },
+  bsmRh: {
+    title: "BSM RH",
+    company: "ISA Solutions",
+    technologies: ["React", "TypeScript", "Node.js", "TanStack Query", "GraphQL"],
+    description:
+      "Application de gestion des ressources humaines de la British School of Madagascar, développée chez ISA Solutions avec React, TypeScript, Node.js, TanStack Query et GraphQL.",
+    color: "#1e3a8a",
+  },
+  iAsa: {
+    title: "I-Asa",
+    company: "ISA Solutions",
+    technologies: ["React", "TypeScript", "Node.js", "TanStack Query", "GraphQL"],
+    description:
+      "Application de gestion des ressources humaines, développée chez ISA Solutions avec React, TypeScript, Node.js, TanStack Query et GraphQL.",
+    color: "#7c3aed",
+  },
+  winorwin: {
+    title: "Winorwin",
+    company: "ISA Solutions",
+    url: "https://www.winorwin.fr/",
+    technologies: ["Python", "Django"],
+    description: "Site Winorwin, développé chez ISA Solutions avec Python et Django.",
+    color: "#0c4b33",
+  },
+  outscaller: {
+    title: "Outscaller",
+    company: "I-numera",
+    technologies: ["SaaS"],
+    description:
+      "Plateforme SaaS pour centres d'appel et freelances : espace de travail clé en main pour les agents, projets prêts à prospecter avec leur cahier des charges, suivi de la production des appels et des résultats, gestion automatique des abonnements et des commissions. Un outil moderne, fluide, sécurisé et évolutif.",
+    color: "#0f766e",
+  },
 };
 
 export const projectRows = [
   { title: "Projets coup de cœur ❤️", projects: [P.taskList, P.lambake, P.flight] },
-  { title: "Autres projets", projects: [P.school, P.jobsy] },
+  { title: "Projets professionnels", projects: [P.bsmOnline, P.bsmRh, P.iAsa, P.winorwin, P.outscaller] },
+  { title: "Projets personnels et académiques", projects: [P.school, P.jobsy] },
 ];
 
 /* ---------- Page Technos ---------- */
@@ -168,6 +264,9 @@ export const technos = {
         { name: "PHP", imageUrl: `${DEVICON}/php/php-original.svg`, bgColor: "#ffffff", noText: true },
         { name: "MySQL", imageUrl: `${DEVICON}/mysql/mysql-original.svg`, bgColor: "#ffffff", noText: true },
         { name: "jQuery", imageUrl: `${DEVICON}/jquery/jquery-original.svg`, bgColor: "#f5f5f5", noText: true },
+        { name: "Python", imageUrl: `${DEVICON}/python/python-original.svg`, bgColor: "#ffffff" },
+        { name: "Node.js", imageUrl: `${DEVICON}/nodejs/nodejs-original.svg`, bgColor: "#1b1b1b" },
+        { name: "GraphQL", imageUrl: `${DEVICON}/graphql/graphql-plain.svg`, bgColor: "#ffffff" },
       ],
     },
     {
@@ -178,6 +277,8 @@ export const technos = {
         { name: "React", imageUrl: `${DEVICON}/react/react-original.svg`, bgColor: "#23272f" },
         { name: "Next.js", imageUrl: `${DEVICON}/nextjs/nextjs-original.svg`, bgColor: "#ffffff" },
         { name: "Vue.js", imageUrl: `${DEVICON}/vuejs/vuejs-original.svg`, bgColor: "#1a1a1a" },
+        { name: "Django", imageUrl: `${DEVICON}/django/django-plain.svg`, bgColor: "#ffffff" },
+        { name: "TanStack Query", bgColor: "#ff4154" },
         { name: "Phaser 3", bgColor: "#2b1b4a" },
       ],
     },
@@ -186,9 +287,12 @@ export const technos = {
       items: [
         { name: "Tailwind CSS", imageUrl: `${DEVICON}/tailwindcss/tailwindcss-original.svg`, bgColor: "#030712" },
         { name: "Bootstrap", imageUrl: `${DEVICON}/bootstrap/bootstrap-original.svg`, bgColor: "#050606" },
+        { name: "Sass", imageUrl: `${DEVICON}/sass/sass-original.svg`, bgColor: "#ffffff" },
         { name: "Git", imageUrl: `${DEVICON}/git/git-original.svg`, bgColor: "#ffffff" },
         { name: "GitHub", imageUrl: `${DEVICON}/github/github-original.svg`, bgColor: "#ffffff" },
+        { name: "GitLab", imageUrl: `${DEVICON}/gitlab/gitlab-original.svg`, bgColor: "#ffffff" },
         { name: "Photoshop", imageUrl: `${DEVICON}/photoshop/photoshop-original.svg`, bgColor: "#001e36" },
+        { name: "Canva", imageUrl: `${DEVICON}/canva/canva-original.svg`, bgColor: "#ffffff" },
       ],
     },
   ],
