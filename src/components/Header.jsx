@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { profile } from "../data/portfolio";
 import { NAV } from "./nav";
 import SocialLinks from "./SocialLinks";
+import ThemeToggle from "./ThemeToggle";
 import { useUI } from "./UIContext";
 
 export default function Header({ route }) {
@@ -36,6 +37,7 @@ export default function Header({ route }) {
         <div className="right-content">
           <div className="social-media-link">
             <SocialLinks />
+            <ThemeToggle />
             <div className="avatar" role="button" aria-label="Mon profil" onClick={openProfil} />
           </div>
         </div>
