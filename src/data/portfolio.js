@@ -140,6 +140,15 @@ export const experiences = [
 /* ---------- Page Projets ----------
    title, description, imageUrl, technologies[], github, note (badge rouge, optionnel), color */
 const P = {
+  pharmastock: {
+    title: "PharmaStock",
+    imageUrl: "/images/cards/pharmastock.jpg",
+    note: "Nouveau",
+    technologies: ["Next.js", "React", "TypeScript", "GraphQL", "PostgreSQL", "TanStack Query", "Tailwind"],
+    description:
+      "SaaS de gestion de stock pour les pharmacies de Madagascar : catalogue et import Excel, lots et dates de péremption (règle FEFO), réceptions fournisseurs, ventes avec ticket, inventaires, alertes, tableau de bord et rapports PDF / Excel. Multi-pharmacies, quatre rôles aux droits distincts, données isolées par client et journal d'audit, le tout couvert par plus de 750 tests automatisés.",
+    color: "#022c22",
+  },
   taskList: {
     title: "TaskList",
     imageUrl: "https://i.pinimg.com/736x/8a/b1/16/8ab116dc6875fa277128db80eb116a56.jpg",
@@ -238,7 +247,7 @@ const P = {
 };
 
 export const projectRows = [
-  { title: "Projets coup de cœur ❤️", projects: [P.taskList, P.lambake, P.flight] },
+  { title: "Projets coup de cœur ❤️", projects: [P.pharmastock, P.taskList, P.lambake, P.flight] },
   { title: "Projets professionnels", projects: [P.bsmOnline, P.bsmRh, P.iAsa, P.winorwin, P.outscaller] },
   { title: "Projets personnels et académiques", projects: [P.school, P.jobsy] },
 ];
