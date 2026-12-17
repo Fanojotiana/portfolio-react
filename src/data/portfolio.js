@@ -154,6 +154,7 @@ const P = {
     imageUrl: "/images/cards/astra.jpg",
     note: "Nouveau",
     technologies: ["React", "Three.js", "React Three Fiber", "GSAP", "Tailwind"],
+    url: "https://astra-nine-pink.vercel.app",
     github: "https://github.com/Fanojotiana/astra-explore-the-unknown",
     description:
       "Expérience web immersive d'astronomie en 3D : planète procédurale animée, système solaire interactif avec données NASA, voyage caméra vers galaxies et nébuleuses, laboratoire pour générer et exporter sa propre galaxie, et section éditoriale avec visualisations de données. Textures générées en code, transitions cinématiques, mode animations réduites et mode Lite adaptatif.",
