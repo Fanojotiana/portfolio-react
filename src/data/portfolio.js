@@ -149,6 +149,16 @@ const P = {
       "SaaS de gestion de stock pour les pharmacies de Madagascar : catalogue et import Excel, lots et dates de péremption (règle FEFO), réceptions fournisseurs, ventes avec ticket, inventaires, alertes, tableau de bord et rapports PDF / Excel. Multi-pharmacies, quatre rôles aux droits distincts, données isolées par client et journal d'audit, le tout couvert par plus de 750 tests automatisés.",
     color: "#022c22",
   },
+  astra: {
+    title: "ASTRA — Explore the Unknown",
+    imageUrl: "/images/cards/astra.jpg",
+    note: "Nouveau",
+    technologies: ["React", "Three.js", "React Three Fiber", "GSAP", "Tailwind"],
+    github: "https://github.com/Fanojotiana/astra-explore-the-unknown",
+    description:
+      "Expérience web immersive d'astronomie en 3D : planète procédurale animée, système solaire interactif avec données NASA, voyage caméra vers galaxies et nébuleuses, laboratoire pour générer et exporter sa propre galaxie, et section éditoriale avec visualisations de données. Textures générées en code, transitions cinématiques, mode animations réduites et mode Lite adaptatif.",
+    color: "#070916",
+  },
   taskList: {
     title: "TaskList",
     imageUrl: "https://i.pinimg.com/736x/8a/b1/16/8ab116dc6875fa277128db80eb116a56.jpg",
@@ -247,7 +257,7 @@ const P = {
 };
 
 export const projectRows = [
-  { title: "Projets coup de cœur ❤️", projects: [P.pharmastock, P.taskList, P.lambake, P.flight] },
+  { title: "Projets coup de cœur ❤️", projects: [P.astra, P.pharmastock, P.taskList, P.lambake, P.flight] },
   { title: "Projets professionnels", projects: [P.bsmOnline, P.bsmRh, P.iAsa, P.winorwin, P.outscaller] },
   { title: "Projets personnels et académiques", projects: [P.school, P.jobsy] },
 ];
