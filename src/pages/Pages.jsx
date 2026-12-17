@@ -10,9 +10,10 @@ const stripProto = (u = "") => u.replace(/^https?:\/\//, "");
 /* Conversion des données vers le format des cartes */
 const projectToCard = (p) => ({
   title: p.title,
-  subtitle: p.github ? stripProto(p.github) : p.company,
-  url: p.github || p.url,
-  urlLabel: p.github ? "Voir sur GitHub" : "Visiter le site",
+  subtitle: p.company || (p.url ? stripProto(p.url).replace(/\/$/, "") : stripProto(p.github)),
+  // Le site en ligne passe avant le dépôt GitHub quand les deux existent
+  url: p.url || p.github,
+  urlLabel: p.url ? "Visiter le site" : "Voir sur GitHub",
   imageUrl: p.imageUrl,
   color: p.color,
   note: p.note || p.company,
