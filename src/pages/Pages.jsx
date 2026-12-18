@@ -13,7 +13,7 @@ const projectToCard = (p) => ({
   subtitle: p.company || (p.url ? stripProto(p.url).replace(/\/$/, "") : stripProto(p.github)),
   // Le site en ligne passe avant le dépôt GitHub quand les deux existent
   url: p.url || p.github,
-  urlLabel: p.url ? "Visiter le site" : "Voir sur GitHub",
+  urlLabel: p.urlLabel || (p.url ? "Visiter le site" : "Voir sur GitHub"),
   imageUrl: p.imageUrl,
   color: p.color,
   note: p.note || p.company,

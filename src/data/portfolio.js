@@ -160,6 +160,18 @@ const P = {
       "Expérience web immersive d'astronomie en 3D : planète procédurale animée, système solaire interactif avec données NASA, voyage caméra vers galaxies et nébuleuses, laboratoire pour générer et exporter sa propre galaxie, et section éditoriale avec visualisations de données. Textures générées en code, transitions cinématiques, mode animations réduites et mode Lite adaptatif.",
     color: "#070916",
   },
+  hammerhead: {
+    title: "Hammerhead Survival",
+    imageUrl: "/images/cards/hammerhead-survival.jpg",
+    note: "Nouveau",
+    technologies: ["Flutter", "Dart", "CustomPainter", "Android"],
+    description:
+      "Jeu mobile de survie sous-marine en mode paysage : on incarne un requin (marteau, scie, mako ou tigre, chacun avec sa capacité) qui doit manger pour ne pas mourir de faim tout en fuyant grands blancs, orques, méduses et filets pendant 10 minutes. Graphismes vectoriels dessinés en code, joystick multitouch, sons synthétisés, vibrations et difficulté progressive. APK Android disponible sur GitHub.",
+    url: "https://fanojotiana.github.io/hammerhead-survival/",
+    urlLabel: "Jouer en ligne",
+    github: "https://github.com/Fanojotiana/hammerhead-survival",
+    color: "#0D1B2A",
+  },
   portfolioV2: {
     title: "Portfolio v2",
     imageUrl: "/images/cards/portfolio-v2.jpg",
@@ -268,7 +280,7 @@ const P = {
 };
 
 export const projectRows = [
-  { title: "Projets coup de cœur ❤️", projects: [P.astra, P.portfolioV2, P.pharmastock, P.taskList, P.lambake, P.flight] },
+  { title: "Projets coup de cœur ❤️", projects: [P.hammerhead, P.astra, P.portfolioV2, P.pharmastock, P.taskList, P.lambake, P.flight] },
   { title: "Projets professionnels", projects: [P.bsmOnline, P.bsmRh, P.iAsa, P.winorwin, P.outscaller] },
   { title: "Projets personnels et académiques", projects: [P.school, P.jobsy] },
 ];
